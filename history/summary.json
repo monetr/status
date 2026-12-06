@@ -27,16 +27,16 @@
     "url": "https://status.plaid.com/api/v2/status.json",
     "icon": "https://icons.duckduckgo.com/ip3/status.plaid.com.ico",
     "slug": "plaid",
-    "status": "degraded",
-    "uptime": "97.15%",
-    "uptimeDay": "82.61%",
-    "uptimeWeek": "92.00%",
-    "uptimeMonth": "96.45%",
-    "uptimeYear": "96.58%",
+    "status": "up",
+    "uptime": "97.13%",
+    "uptimeDay": "65.56%",
+    "uptimeWeek": "89.57%",
+    "uptimeMonth": "95.89%",
+    "uptimeYear": "96.53%",
     "time": 248,
-    "timeDay": 229,
-    "timeWeek": 282,
-    "timeMonth": 310,
+    "timeDay": 232,
+    "timeWeek": 278,
+    "timeMonth": 308,
     "timeYear": 250,
     "dailyMinutesDown": {
       "2025-12-11": 362,
@@ -81,7 +81,7 @@
       "2026-11-16": 194,
       "2026-12-04": 434,
       "2026-12-03": 122,
-      "2026-12-06": 250
+      "2026-12-06": 496
     }
   }
 ]
